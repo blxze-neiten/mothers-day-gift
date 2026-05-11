@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Mother's Day Surprise 💖</title>
+
+<!-- PWA -->
+<link rel="manifest" href="manifest.json">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="overlay"></div>
+
+<!-- Floating hearts container -->
+<div id="hearts-container"></div>
+
+<!-- Envelope screen -->
+<div id="envelopeScreen" class="envelope-screen">
+    <div class="envelope" onclick="openEnvelope()">✉️</div>
+    <p>Tap the envelope to open 💌</p>
+</div>
+
+<!-- Main content -->
+<div id="main" class="container hidden">
+
+    <h1>Happy Mother's Day 🌸</h1>
+
+    <input type="text" id="userName" placeholder="Enter Mom's Name">
+
+    <button onclick="startLetter()">Open Letter 💖</button>
+
+    <div id="message" class="letter"></div>
+
+</div>
+
+<!-- Music -->
+<audio id="music" loop>
+    <source src="music.mp3" type="audio/mp3">
+</audio>
+
+<script src="script.js"></script>
+
+</body>
+</html>
